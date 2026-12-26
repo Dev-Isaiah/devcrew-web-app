@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DevCrew: Web App docs</title>
+<meta name="description" content="DevCrew is a free plugin that helps Claude build a web app with you. How to install it, what to say to it, and answers to common questions.">
+<meta property="og:title" content="DevCrew: Web App docs">
+<meta property="og:description" content="DevCrew is a free plugin that helps Claude build a web app with you. How to install it, what to say to it, and answers to common questions.">
+<link rel="canonical" href="https://dev-isaiah.github.io/devcrew-web-app/">
+<link rel="icon" href="icon.png">
+<script src="theme.js"></script>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top">
+  <button class="dc-button dc-button--icon needs-script" id="menu-button" type="button" aria-controls="menu" aria-expanded="false" aria-label="Menu"><svg class="dc-icon" viewBox="0 0 24 24" aria-hidden="true"><path class="if-closed" d="M3 6h18M3 12h18M3 18h18"/><path class="if-open" d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <a class="brand" href="./"><img src="icon.png" alt="" width="36" height="36">DevCrew <span>Docs</span></a>
+  <button class="search-button needs-script" id="search-button" type="button" aria-haspopup="dialog"><svg class="dc-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h12v12H4zM16 16l5 5"/></svg><span>Search the docs</span><kbd>Ctrl K</kbd></button>
+  <button class="dc-button dc-button--icon needs-script" id="theme-button" type="button" aria-label="Switch between light and dark" title="Light or dark"><svg class="dc-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M12 4h8v16h-8z" fill="currentColor"/></svg></button>
+  <a class="dc-button github" href="https://github.com/Dev-Isaiah/devcrew-web-app">GitHub</a>
+</header>
+<div class="frame">
+<nav class="menu" id="menu" aria-label="Docs">
+<h2>Start here</h2>
+<ul><li><a class="dc-nav__item" href="./" aria-current="page">Overview</a></li><li><a class="dc-nav__item" href="install.html">Install it</a></li><li><a class="dc-nav__item" href="first-steps.html">Your first steps</a></li></ul>
+<h2>Use it</h2>
+<ul><li><a class="dc-nav__item" href="what-to-say.html">What to say</a></li><li><a class="dc-nav__item" href="big-jobs.html">Big jobs, in order</a></li><li><a class="dc-nav__item" href="skills.html">All 82 skills</a></li></ul>
+<h2>Help</h2>
+<ul><li><a class="dc-nav__item" href="questions.html">Common questions</a></li><li><a class="dc-nav__item" href="privacy.html">Privacy</a></li></ul>
+<h2>More</h2>
+<ul><li><a class="dc-nav__item" href="cheat-sheet.pdf">Cheat sheet (PDF)</a></li><li><a class="dc-nav__item" href="https://github.com/Dev-Isaiah/devcrew-web-app/issues/new/choose">Report a problem</a></li></ul>
+</nav>
+<main id="main" tabindex="-1">
+<div class="heading">
+<p class="where">Start here</p>
+<h1>Build a web app with Claude</h1>
+<p class="lead">DevCrew is a free plugin with 82 skills for the whole job, from checking your idea to looking after the site once people use it. You ask in your own words, and Claude picks the skill that fits.</p>
+</div>
+
+<div class="content">
+<h2 id="what-do-you-want-to-do">What do you want to do?</h2>
+<ul class="doors">
+<li><a href="install.html"><svg class="dc-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 15v6h16v-6"/></svg><b>Install it</b><span>Add it to the Claude app, or to Claude Code in a terminal.</span></a></li>
+<li><a href="first-steps.html#you-only-have-an-idea"><svg class="dc-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM12 8v8M8 12h8"/></svg><b>Start with an idea</b><span>Find out if it's worth building before you write any code.</span></a></li>
+<li><a href="first-steps.html#you-already-have-a-project"><svg class="dc-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h7l2 3h9v12H3z"/></svg><b>Carry on with a project</b><span>Have Claude look at what's there and tell you what to do next.</span></a></li>
+<li><a href="what-to-say.html#when-somethings-wrong"><svg class="dc-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l10 18H2zM12 10v5M12 18v.01"/></svg><b>Fix something that's wrong</b><span>Your site is down, a key got out, or there's a bug you can't find.</span></a></li>
+</ul>
+<h2 id="get-going-in-3-steps">Get going in 3 steps</h2>
+<ol class="rooms">
+<li><b>Install the plugin</b><p>The <a href="install.html">install page</a> has the steps for the Claude app and for Claude Code.</p></li>
+<li><b>Open a folder</b><p>Use your project's folder, or an empty one if you only have an idea.</p></li>
+<li><b>Say “Where do I start?”</b><p>Claude tells you the one thing to do next, and you take it from there.</p></li>
+</ol>
+<h2 id="what-an-answer-looks-like">What an answer looks like</h2>
+<figure class="chat">
+<p class="you">is my app safe to put online?</p>
+<div class="claude"><p>No, don't put it online yet. I found two serious problems.</p>
+<p><strong>Your bookings are open to the public.</strong> Anyone who visits <code>/api/orders</code> on your site is asking for every row in your bookings table, with no sign-in.</p></div>
+<figcaption>The start of a real answer, from a test on a made-up booking site. The hole was left there on purpose.</figcaption>
+</figure>
+<h2 id="keep-a-copy-by-your-desk">Keep a copy by your desk</h2>
+<p>The cheat sheet has the most useful things to say on one sheet of paper, with every skill listed on the back.</p>
+<p><a class="dc-button" href="cheat-sheet.pdf">Open the cheat sheet (PDF)</a></p>
+<h2 id="what-it-doesnt-make">What it doesn't make</h2>
+<p>Everything DevCrew builds runs in a browser, on phones and computers. If you need an app for the App Store or Google Play, or a desktop program, this isn't the right tool.</p>
+</div>
+<nav class="turn" aria-label="Previous and next page"><a class="next" href="install.html"><span>Next</span>Install it</a></nav>
+<footer>
+<p>
+Copyright © 2026 Isaiah
+</p>
+<p><a href="privacy.html">Privacy</a><a href="https://github.com/Dev-Isaiah/devcrew-web-app/blob/main/LICENSE">License</a><a href="https://github.com/Dev-Isaiah/devcrew-web-app/security/policy">Report a security problem</a></p>
+</footer>
+</main>
+<nav class="contents" aria-labelledby="contents-title"><h2 id="contents-title">On this page</h2><ul><li><a href="#what-do-you-want-to-do">What do you want to do?</a></li><li><a href="#get-going-in-3-steps">Get going in 3 steps</a></li><li><a href="#what-an-answer-looks-like">What an answer looks like</a></li><li><a href="#keep-a-copy-by-your-desk">Keep a copy by your desk</a></li><li><a href="#what-it-doesnt-make">What it doesn't make</a></li></ul></nav>
+</div>
+<dialog class="dc-dialog search" id="search" aria-label="Search the docs">
+  <div class="search__top"><label class="dc-visually-hidden" for="find">Search the docs</label>
+  <input class="dc-input" id="find" type="search" placeholder="Try login, backup or phone" autocomplete="off" spellcheck="false">
+  <button class="dc-button" id="search-close" type="button">Close</button></div>
+  <p class="dc-help" id="found" role="status"></p>
+  <ul id="results"></ul>
+</dialog>
+<script src="search-words.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

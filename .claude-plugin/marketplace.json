@@ -1,0 +1,16 @@
+{
+  "name": "devcrew",
+  "metadata": {
+    "description": "Helps you plan, build and launch a web app, then keep it running. It explains things in plain words and follows the rules your project already has. If you don't know where to begin, ask \"where do I start?\""
+  },
+  "owner": {
+    "name": "Isaiah"
+  },
+  "plugins": [
+    {
+      "name": "devcrew-web-app",
+      "source": "./",
+      "description": "Helps you plan, build and launch a web app, then keep it running. It explains things in plain words and follows the rules your project already has. If you don't know where to begin, ask \"where do I start?\""
+    }
+  ]
+}

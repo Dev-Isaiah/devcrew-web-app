@@ -1,0 +1,52 @@
+{
+  "description": "Three hooks. Start note (start.js): one short reminder per session to use the matching skill and keep replies easy to follow; it only prints text. Time check (time-check.js): after about 10 minutes on one request, reminds Claude to check in and close what it started; it never blocks anything, and keeps two times per session in the temp folder. Guard (guard.js, Lock 2): blocks Claude from reading real .env and key files, from running a few dangerous commands, and from writing text that looks like a real API key into code. Turn all of them off by disabling the DevCrew plugin.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/start.js\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Read|Write|Edit|MultiEdit|NotebookEdit|Grep|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/guard.js\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/time-check.js\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Bash|PowerShell|Write|Edit|MultiEdit|AskUserQuestion",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/time-check.js\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

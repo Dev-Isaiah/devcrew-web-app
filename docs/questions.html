@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Common questions | DevCrew: Web App docs</title>
+<meta name="description" content="Answers about what DevCrew costs, selling what you build, privacy, security and what to do when the wrong skill starts.">
+<meta property="og:title" content="Common questions | DevCrew: Web App docs">
+<meta property="og:description" content="Answers about what DevCrew costs, selling what you build, privacy, security and what to do when the wrong skill starts.">
+<link rel="canonical" href="https://dev-isaiah.github.io/devcrew-web-app/questions.html">
+<link rel="icon" href="icon.png">
+<script src="theme.js"></script>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top">
+  <button class="dc-button dc-button--icon needs-script" id="menu-button" type="button" aria-controls="menu" aria-expanded="false" aria-label="Menu"><svg class="dc-icon" viewBox="0 0 24 24" aria-hidden="true"><path class="if-closed" d="M3 6h18M3 12h18M3 18h18"/><path class="if-open" d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <a class="brand" href="./"><img src="icon.png" alt="" width="36" height="36">DevCrew <span>Docs</span></a>
+  <button class="search-button needs-script" id="search-button" type="button" aria-haspopup="dialog"><svg class="dc-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h12v12H4zM16 16l5 5"/></svg><span>Search the docs</span><kbd>Ctrl K</kbd></button>
+  <button class="dc-button dc-button--icon needs-script" id="theme-button" type="button" aria-label="Switch between light and dark" title="Light or dark"><svg class="dc-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M12 4h8v16h-8z" fill="currentColor"/></svg></button>
+  <a class="dc-button github" href="https://github.com/Dev-Isaiah/devcrew-web-app">GitHub</a>
+</header>
+<div class="frame">
+<nav class="menu" id="menu" aria-label="Docs">
+<h2>Start here</h2>
+<ul><li><a class="dc-nav__item" href="./">Overview</a></li><li><a class="dc-nav__item" href="install.html">Install it</a></li><li><a class="dc-nav__item" href="first-steps.html">Your first steps</a></li></ul>
+<h2>Use it</h2>
+<ul><li><a class="dc-nav__item" href="what-to-say.html">What to say</a></li><li><a class="dc-nav__item" href="big-jobs.html">Big jobs, in order</a></li><li><a class="dc-nav__item" href="skills.html">All 82 skills</a></li></ul>
+<h2>Help</h2>
+<ul><li><a class="dc-nav__item" href="questions.html" aria-current="page">Common questions</a></li><li><a class="dc-nav__item" href="privacy.html">Privacy</a></li></ul>
+<h2>More</h2>
+<ul><li><a class="dc-nav__item" href="cheat-sheet.pdf">Cheat sheet (PDF)</a></li><li><a class="dc-nav__item" href="https://github.com/Dev-Isaiah/devcrew-web-app/issues/new/choose">Report a problem</a></li></ul>
+</nav>
+<main id="main" tabindex="-1">
+<div class="heading">
+<p class="where">Help</p>
+<h1>Common questions</h1>
+<p class="lead">If yours isn't here, <a href="https://github.com/Dev-Isaiah/devcrew-web-app/issues/new/choose">ask it on GitHub</a>.</p>
+</div>
+<details class="contents-small"><summary>On this page</summary><nav aria-label="On this page"><ul><li><a href="#does-it-cost-anything">Does it cost anything?</a></li><li><a href="#can-i-sell-the-app-i-build-with-it">Can I sell the app I build with it?</a></li><li><a href="#can-it-make-a-phone-app">Can it make a phone app?</a></li><li><a href="#the-wrong-skill-started-or-none-did">The wrong skill started, or none did</a></li><li><a href="#does-it-send-my-code-anywhere">Does it send my code anywhere?</a></li><li><a href="#will-it-ignore-my-projects-own-rules">Will it ignore my project's own rules?</a></li><li><a href="#will-it-make-my-app-secure">Will it make my app secure?</a></li></ul></nav></details>
+<div class="content">
+<h2 id="does-it-cost-anything">Does it cost anything?</h2>
+<p>No, DevCrew is free. You pay for whatever Claude plan you use, and later for things your app needs, such as hosting. Ask “How much will this cost me a month?” to see that before you start.</p>
+<h2 id="can-i-sell-the-app-i-build-with-it">Can I sell the app I build with it?</h2>
+<p>Yes. The app is yours. What you can't do is sell DevCrew itself, or a renamed copy of it. The <a href="https://github.com/Dev-Isaiah/devcrew-web-app/blob/main/LICENSE">license</a> has the exact terms.</p>
+<h2 id="can-it-make-a-phone-app">Can it make a phone app?</h2>
+<p>It builds websites and web apps, which also work in a phone's browser. It doesn't make apps for the App Store or Google Play, or desktop programs.</p>
+<h2 id="the-wrong-skill-started-or-none-did">The wrong skill started, or none did</h2>
+<p>Name the one you want, like “use fix-a-bug”. The <a href="skills.html">skills page</a> has all the names. Then please <a href="https://github.com/Dev-Isaiah/devcrew-web-app/issues/new/choose">tell me what you typed</a>, so I can fix it.</p>
+<h2 id="does-it-send-my-code-anywhere">Does it send my code anywhere?</h2>
+<p>DevCrew doesn't. It has three small scripts that run on your computer, and none of them sends anything. Claude itself works the way it always does. The <a href="privacy.html">privacy page</a> has the details.</p>
+<h2 id="will-it-ignore-my-projects-own-rules">Will it ignore my project's own rules?</h2>
+<p>No. Rules in your <code>CLAUDE.md</code> file or your design system win. DevCrew only steps in where your project doesn't say.</p>
+<h2 id="will-it-make-my-app-secure">Will it make my app secure?</h2>
+<p>It catches a lot, but nobody can promise that. If you store health, payment or other sensitive data, pay a professional to test your app.</p>
+</div>
+<nav class="turn" aria-label="Previous and next page"><a class="previous" href="skills.html"><span>Previous</span>All 82 skills</a><a class="next" href="privacy.html"><span>Next</span>Privacy</a></nav>
+<footer>
+<p>
+Copyright © 2026 Isaiah
+</p>
+<p><a href="privacy.html">Privacy</a><a href="https://github.com/Dev-Isaiah/devcrew-web-app/blob/main/LICENSE">License</a><a href="https://github.com/Dev-Isaiah/devcrew-web-app/security/policy">Report a security problem</a></p>
+</footer>
+</main>
+<nav class="contents" aria-labelledby="contents-title"><h2 id="contents-title">On this page</h2><ul><li><a href="#does-it-cost-anything">Does it cost anything?</a></li><li><a href="#can-i-sell-the-app-i-build-with-it">Can I sell the app I build with it?</a></li><li><a href="#can-it-make-a-phone-app">Can it make a phone app?</a></li><li><a href="#the-wrong-skill-started-or-none-did">The wrong skill started, or none did</a></li><li><a href="#does-it-send-my-code-anywhere">Does it send my code anywhere?</a></li><li><a href="#will-it-ignore-my-projects-own-rules">Will it ignore my project's own rules?</a></li><li><a href="#will-it-make-my-app-secure">Will it make my app secure?</a></li></ul></nav>
+</div>
+<dialog class="dc-dialog search" id="search" aria-label="Search the docs">
+  <div class="search__top"><label class="dc-visually-hidden" for="find">Search the docs</label>
+  <input class="dc-input" id="find" type="search" placeholder="Try login, backup or phone" autocomplete="off" spellcheck="false">
+  <button class="dc-button" id="search-close" type="button">Close</button></div>
+  <p class="dc-help" id="found" role="status"></p>
+  <ul id="results"></ul>
+</dialog>
+<script src="search-words.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

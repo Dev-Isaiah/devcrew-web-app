@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project plan</title>
+<!-- DevCrew plan page. Edit only the PLAN block right below. The rest draws the page.
+     How to fill it in: the plan-the-build skill's references/plan-page.md. No keys, passwords or customer details in here. -->
+<script>
+const PLAN = {
+  name: "Dog groomer booking app",
+  oneLine: "Customers book a time for their dog. The groomer sees who is coming today.",
+  updated: "2026-12-25",
+  // The person's path through the app, 3 to 6 screens.
+  // picture: list | times | form | done | text | cards | pay
+  path: [
+    { title: "Pick a service", picture: "list", words: ["Bath and brush", "Full groom", "Nail trim"] },
+    { title: "Pick a day and time", picture: "times", words: ["10:00", "11:15", "1:30", "2:45"] },
+    { title: "Sign in", picture: "form", words: ["Email", "Password"], button: "Sign in" },
+    { title: "Type your details", picture: "form", words: ["Your name", "Phone", "Dog's name"], button: "Book" },
+    { title: "See \u201cYou're booked\u201d", picture: "done", words: ["You're booked", "Thu, 1:30 PM"] }
+  ],
+  // state: done | now | next. Only one milestone and one ticket are "now".
+  // A later ticket needs only id and title until its milestone starts.
+  milestones: [
+    { title: "Customers can book", state: "now", tickets: [
+      { id: 1, title: "Set up the empty app", state: "done", does: "Your app opens on your computer." },
+      { id: 2, title: "Let customers sign up and sign in", state: "done", does: "Each customer gets their own account." },
+      { id: 3, title: "Allow each time to be booked once", state: "done", does: "Two dogs never get the same time." },
+      { id: 4, title: "Build the booking page", state: "now",
+        does: "On this page, a customer picks a service, a day and a time, then presses Book.",
+        tryIt: "open your app and book a bath.",
+        lookFor: "Look for the words \u201cYou're booked.\u201d",
+        ifNot: "I didn't see You're booked" },
+      { id: 5, title: "Build the My bookings page", state: "next",
+        does: "On this page, a customer sees every time they booked.",
+        tryIt: "open your app and press My bookings.",
+        lookFor: "Look for the bath you booked in ticket 4.",
+        ifNot: "I didn't see my bath" }
+    ] },
+    { title: "The groomer can run the day", state: "next", tickets: [
+      { id: 6, title: "Show today's bookings" }, { id: 7, title: "Add a booking made by phone" }, { id: 8, title: "Block time off" }
+    ] },
+    { title: "Real customers can use it", state: "next", tickets: [
+      { id: 9, title: "Check that customer details are private" }, { id: 10, title: "Put the app online" }
+    ] }
+  ],
+  later: ["Paying online", "Reminder emails"]
+};
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1d26);--ink:light-dark(#11284a,#eaf4f5);--soft:light-dark(#4a5d78,#a9c0c8);--teal:light-dark(#0d7a84,#0b5f68);--link:light-dark(#0b6b74,#7fd6dc);--line:light-dark(#cfdde2,#2b4753);--now:light-dark(#fff3cf,#3a3313);--yel:#f7cf6a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*,::before,::after{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.in{max-width:1120px;margin:auto}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.08;margin:0 0 10px;font-weight:800}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.15;margin:0 0 18px;font-weight:800}
+p{margin:0;max-width:62ch}
+.top{background:var(--teal);color:#fff}.top p{font-size:19px}
+.path{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(var(--n,5),minmax(0,1fr));gap:34px}
+.path li{position:relative}.path svg{display:block;width:100%;height:auto;border-radius:12px;background:#fff}
+.path b{display:block;margin-top:10px;font-size:18px;line-height:1.25}
+.path li+li::before{content:"";position:absolute;left:-26px;top:27%;width:16px;height:16px;border:solid var(--yel);border-width:4px 4px 0 0;transform:rotate(45deg)}
+.map{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr))}
+.map .past::after{background:var(--teal);border-color:var(--teal)}.map .past::before{background:var(--teal)}
+.map li{position:relative;padding:50px 20px 0 0}
+.map li::before{content:"";position:absolute;top:15px;left:0;right:0;height:6px;background:var(--line)}
+.map li:last-child::before{right:auto;width:0}
+.map li::after{content:"";position:absolute;top:2px;left:0;width:32px;height:32px;border-radius:50%;background:var(--bg);border:6px solid var(--line)}
+.map .on::after{background:var(--yel);border-color:var(--teal)}
+.map .on::before{background:linear-gradient(90deg,var(--teal) 60%,var(--line) 60%)}
+.map b{display:block;font-size:20px;line-height:1.25}.map span{color:var(--soft)}
+.map .on span{color:var(--ink);font-weight:700}
+details{border-top:2px solid var(--line)}details:last-child{border-bottom:2px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:12px;align-items:center;padding:14px 0;min-height:56px;font-weight:700;font-size:19px}
+summary::-webkit-details-marker{display:none}
+summary:focus-visible,button:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+summary i{width:30px;height:30px;border-radius:50%;border:3px solid var(--line);display:grid;place-items:center}
+.done i{background:var(--teal);border-color:var(--teal)}.now i{background:var(--yel);border-color:var(--teal)}
+summary em{font-style:normal;font-size:15px;color:var(--soft)}
+.now{background:var(--now);border-radius:14px;border:0;margin:6px 0;padding:6px 18px 20px}.now+details{border-top:0}.now em{color:var(--ink)}
+.body{padding:0 0 18px 46px}.now .body{padding-bottom:0}
+ol.do{margin:14px 0;padding-left:24px}ol.do li{margin:12px 0;padding-left:4px}
+button{font:700 16px Nunito,sans-serif;min-height:44px;padding:0 16px;margin-left:8px;border:0;border-radius:10px;background:var(--teal);color:#fff;cursor:pointer}
+.end{display:grid;gap:8px}
+.later{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
+.later h3{margin:0 0 6px;font-size:20px}.later ul{margin:0;padding-left:20px}.later li{margin:6px 0}
+.foot{background:var(--teal);color:#fff}
+@media(max-width:700px){
+.path{grid-template-columns:1fr;gap:26px}.path li{display:grid;grid-template-columns:112px minmax(0,1fr);gap:18px;align-items:center}.path b{margin:0;font-size:20px}
+.path li+li::before{left:48px;top:-22px;transform:rotate(135deg)}
+.map{grid-template-columns:1fr}.map li{padding:0 0 28px 50px;min-height:70px}.map li::before{top:20px;bottom:-10px;left:13px;right:auto;width:6px;height:auto}.map li:last-child::before{display:none}
+.map .on::before{background:linear-gradient(var(--teal) 60%,var(--line) 60%)}.map li::after{top:0}
+.later{grid-template-columns:1fr;gap:24px}.body{padding-left:0}.now{padding-inline:14px}button{margin:8px 0 0;display:block}
+}
+</style></head><body>
+<header class="band top"><div class="in">
+<h1 id="name"></h1><p id="one"></p>
+<ol class="path" id="path" aria-label="The screens a person goes through, in order"></ol>
+</div></header>
+<section class="band"><div class="in"><h2 id="where"></h2><ol class="map" id="map"></ol></div></section>
+<section class="band" id="nowBand" style="padding-top:0"><div class="in">
+<h2 id="tixTitle"></h2>
+<p style="margin-bottom:18px">Do one ticket in each session. Tap a ticket to see its steps.</p>
+<div id="tix"></div></div></section>
+<section class="band" id="laterBand" style="padding-top:0"><div class="in later" id="later"></div></section>
+<footer class="band foot"><div class="in"><p id="foot"></p></div></footer>
+
+<script>{
+const $=id=>document.getElementById(id);
+const e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const T='#0d7a84',N='#11284a',L='#d5e4e7',Y='#f7cf6a',G='#5d6f88';
+const cut=(s,n)=>{s=String(s??'');return e(s.length>n?s.slice(0,n-1).trimEnd()+'\u2026':s)};
+const r=(x,y,w,h,f,q=4,line)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${q}" fill="${f}" ${line?`stroke="${line}" stroke-width="2"`:''}/>`;
+const t=(x,y,s,f=N,z=11,a='start')=>`<text x="${x}" y="${y}" font-size="${z}" font-weight="700" fill="${f}" text-anchor="${a}" font-family="Nunito,sans-serif">${s}</text>`;
+const top=`<circle cx="16" cy="14" r="7" fill="${Y}"/>`+r(28,11,34,6,N,3)+r(0,27,160,1.5,L,0);
+const btn=(y,s)=>r(12,y,136,19,T,6)+t(80,y+13.5,cut(s,22),'#fff',11,'middle');
+const draw={
+ list:w=>w.slice(0,3).map((n,i)=>r(12,38+i*32,136,25,i?'#fff':T,6,i?L:T)+t(22,54+i*32,cut(n,20),i?N:'#fff')).join(''),
+ times:w=>['Tue','Wed','Thu','Fri'].map((d,i)=>r(12+i*35,38,31,28,i==2?T:'#fff',5,i==2?T:L)+t(27.5+i*35,56,d,i==2?'#fff':N,10.5,'middle')).join('')
+   +w.slice(0,4).map((n,i)=>r(12+i%2*70,76+(i>>1)*27,66,22,i==2?T:'#fff',5,i==2?T:L)+t(45+i%2*70,91+(i>>1)*27,cut(n,9),i==2?'#fff':N,11,'middle')).join(''),
+ form:(w,b)=>w.slice(0,3).map((n,i)=>r(12,37+i*25,136,20,'#fff',4,L)+t(20,51+i*25,cut(n,20),G,10.5)).join('')+btn(113,b||'Save'),
+ done:w=>`<circle cx="80" cy="62" r="20" fill="${T}"/><path d="M71 62l7 7 12-14" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>`+t(80,102,cut(w[0]||'Done',18),N,15,'middle')+t(80,120,cut(w[1],24),G,11,'middle'),
+ text:w=>t(12,50,cut(w[0],19),N,14)+[62,74,86,98].map((y,i)=>r(12,y,[136,126,132,84][i],6,L,3)).join('')+(w[1]?btn(113,w[1]):''),
+ cards:w=>[0,1,2,3].map(i=>r(12+i%2*70,37+(i>>1)*50,66,44,'#fff',6,L)+r(18+i%2*70,43+(i>>1)*50,54,17,i?L:Y,3)+t(18+i%2*70,74+(i>>1)*50,cut(w[i],9),N,9.5)).join(''),
+ pay:(w,b)=>t(12,50,cut(w[0]||'Total',12),G)+t(148,50,cut(w[1],9),N,14,'end')+r(12,60,136,20,'#fff',4,L)+t(20,74,'Card number',G,10.5)+r(12,85,65,20,'#fff',4,L)+r(83,85,65,20,'#fff',4,L)+btn(113,b||'Pay')
+};
+document.title=PLAN.name+' plan';
+$('name').textContent=PLAN.name;$('one').textContent=PLAN.oneLine;
+const path=PLAN.path||[];$('path').style.setProperty('--n',Math.max(path.length,1));
+$('path').innerHTML=path.map(s=>`<li><svg viewBox="0 0 160 140" aria-hidden="true">${top+(draw[s.picture]||draw.text)(s.words||[],s.button)}</svg><b>${e(s.title)}</b></li>`).join('');
+
+const M=PLAN.milestones||[],at=M.findIndex(m=>m.state=='now');
+const count=m=>{const k=m.tickets||[],d=k.filter(x=>x.state=='done').length,s=k.length+(k.length==1?' ticket':' tickets');
+ return m.state=='done'?'Done':m.state=='now'?(k.length?`You are here. ${d} of ${s} done.`:'You are here. Tickets come next.'):(k.length?s:'')};
+$('where').textContent=at>=0?`You are on milestone ${at+1} of ${M.length}`:M.length&&M.every(m=>m.state=='done')?'Every milestone is done':'The milestones';
+$('map').style.setProperty('--n',Math.max(M.length,1));
+$('map').innerHTML=M.map(m=>`<li class="${m.state=='now'?'on':m.state=='done'?'past':''}"><b>${e(m.title)}</b><span>${count(m)}</span></li>`).join('');
+
+const tick='<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.5 3.5L13 4.5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const now=M[at],K=now&&now.tickets||[];
+if(!K.length)$('nowBand').remove();else{
+$('tixTitle').textContent=`Milestone ${at+1} tickets`;
+$('tix').innerHTML=K.map(k=>{const s=k.state||'next',go=`Start ticket ${k.id}`;
+ return `<details class="${s=='done'||s=='now'?s:'next'}"${s=='now'?' open':''}><summary><i>${s=='done'?tick:''}</i><span>Ticket ${e(k.id)}: ${e(k.title)}</span><em>${s=='done'?'Done':s=='now'?'Do this now':'Next'}</em></summary><div class="body"><p>${e(k.does)}</p>${s=='done'||!k.tryIt?'':`<ol class="do"><li>Open a new session and type: <b>${e(go)}</b><button type="button" data-c="${e(go)}">Copy</button></li><li>When Claude says it's ready, ${e(k.tryIt)}</li><li>${e(k.lookFor)}</li></ol><div class="end"><p><b>You see it:</b> Ticket ${e(k.id)} is finished. Close the session.</p><p><b>You don't see it:</b> Type \u201c${e(k.ifNot)}.\u201d</p></div>`}</div></details>`}).join('');
+$('tix').addEventListener('click',async v=>{const b=v.target.closest('button');if(!b)return;try{await navigator.clipboard.writeText(b.dataset.c);b.textContent='Copied'}catch{b.textContent='Select the words to copy'}setTimeout(()=>b.textContent='Copy',2000)});}
+const col=(h,k)=>`<div><h3>${e(h)}</h3><ul>${k.map(x=>`<li>${e(x)}</li>`).join('')}</ul></div>`;
+const rest=M.map((m,i)=>[m,i]).filter(([m,i])=>i!=at&&m.state!='done'&&(m.tickets||[]).length).map(([m,i])=>col(`Milestone ${i+1}`,m.tickets.map(k=>`Ticket ${k.id}: ${k.title}`)));
+if((PLAN.later||[]).length)rest.push(col('Saved for a later version',PLAN.later));
+if(rest.length)$('later').innerHTML=rest.join('');else $('laterBand').remove();
+$('foot').textContent='Last updated '+PLAN.updated+'. Claude updates this page when a ticket is finished.';
+}</script></body></html>

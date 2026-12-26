@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install it | DevCrew: Web App docs</title>
+<meta name="description" content="How to add DevCrew to the Claude app or Claude Code, check that it works, update it and remove it.">
+<meta property="og:title" content="Install it | DevCrew: Web App docs">
+<meta property="og:description" content="How to add DevCrew to the Claude app or Claude Code, check that it works, update it and remove it.">
+<link rel="canonical" href="https://dev-isaiah.github.io/devcrew-web-app/install.html">
+<link rel="icon" href="icon.png">
+<script src="theme.js"></script>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top">
+  <button class="dc-button dc-button--icon needs-script" id="menu-button" type="button" aria-controls="menu" aria-expanded="false" aria-label="Menu"><svg class="dc-icon" viewBox="0 0 24 24" aria-hidden="true"><path class="if-closed" d="M3 6h18M3 12h18M3 18h18"/><path class="if-open" d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <a class="brand" href="./"><img src="icon.png" alt="" width="36" height="36">DevCrew <span>Docs</span></a>
+  <button class="search-button needs-script" id="search-button" type="button" aria-haspopup="dialog"><svg class="dc-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h12v12H4zM16 16l5 5"/></svg><span>Search the docs</span><kbd>Ctrl K</kbd></button>
+  <button class="dc-button dc-button--icon needs-script" id="theme-button" type="button" aria-label="Switch between light and dark" title="Light or dark"><svg class="dc-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M12 4h8v16h-8z" fill="currentColor"/></svg></button>
+  <a class="dc-button github" href="https://github.com/Dev-Isaiah/devcrew-web-app">GitHub</a>
+</header>
+<div class="frame">
+<nav class="menu" id="menu" aria-label="Docs">
+<h2>Start here</h2>
+<ul><li><a class="dc-nav__item" href="./">Overview</a></li><li><a class="dc-nav__item" href="install.html" aria-current="page">Install it</a></li><li><a class="dc-nav__item" href="first-steps.html">Your first steps</a></li></ul>
+<h2>Use it</h2>
+<ul><li><a class="dc-nav__item" href="what-to-say.html">What to say</a></li><li><a class="dc-nav__item" href="big-jobs.html">Big jobs, in order</a></li><li><a class="dc-nav__item" href="skills.html">All 82 skills</a></li></ul>
+<h2>Help</h2>
+<ul><li><a class="dc-nav__item" href="questions.html">Common questions</a></li><li><a class="dc-nav__item" href="privacy.html">Privacy</a></li></ul>
+<h2>More</h2>
+<ul><li><a class="dc-nav__item" href="cheat-sheet.pdf">Cheat sheet (PDF)</a></li><li><a class="dc-nav__item" href="https://github.com/Dev-Isaiah/devcrew-web-app/issues/new/choose">Report a problem</a></li></ul>
+</nav>
+<main id="main" tabindex="-1">
+<div class="heading">
+<p class="where">Start here</p>
+<h1>Install it</h1>
+<p class="lead">Pick the place where you use Claude and follow the steps there. You only need one of the two.</p>
+</div>
+<details class="contents-small"><summary>On this page</summary><nav aria-label="On this page"><ul><li><a href="#in-the-claude-app">In the Claude app</a></li><li><a href="#in-claude-code">In Claude Code</a></li><li><a href="#what-you-need">What you need</a></li><li><a href="#check-that-it-works">Check that it works</a></li><li><a href="#update-it">Update it</a></li><li><a href="#turn-it-off-or-remove-it">Turn it off or remove it</a></li></ul></nav></details>
+<div class="content">
+<h2 id="in-the-claude-app">In the Claude app</h2>
+<ol class="rooms">
+<li><b>Open your plugins</b><p>Go to <strong>Customize</strong>, then <strong>Plugins</strong>.</p></li>
+<li><b>Add the marketplace</b><p>Choose <strong>Add</strong>, then <strong>Add marketplace</strong>, and paste this:</p>
+<div class="copy"><code>Dev-Isaiah/devcrew-web-app</code><button class="dc-button needs-script" type="button">Copy</button></div></li>
+<li><b>Install it</b><p>Pick <strong>DevCrew: Web App</strong> from the list, then start a new session.</p></li>
+</ol>
+<h2 id="in-claude-code">In Claude Code</h2>
+<ol class="rooms">
+<li><b>Add the marketplace</b><p>Start Claude Code in your terminal and run this:</p>
+<div class="copy"><code>/plugin marketplace add Dev-Isaiah/devcrew-web-app</code><button class="dc-button needs-script" type="button">Copy</button></div></li>
+<li><b>Install the plugin</b>
+<div class="copy"><code>/plugin install devcrew-web-app@devcrew</code><button class="dc-button needs-script" type="button">Copy</button></div></li>
+<li><b>Reload, if it asks you to</b>
+<div class="copy"><code>/reload-plugins</code><button class="dc-button needs-script" type="button">Copy</button></div></li>
+</ol>
+<h2 id="what-you-need">What you need</h2>
+<p>You need your own Claude account. The safety guard, which stops a few risky things before they happen, also needs <a href="https://nodejs.org">Node.js</a>. You probably have that if you've built a web app on this computer before.</p>
+<h2 id="check-that-it-works">Check that it works</h2>
+<p>Start a new session and say “Where do I start?” Claude should look at your folder and tell you what to do next. If you get a general answer instead, say “use ask-the-crew”.</p>
+<h2 id="update-it">Update it</h2>
+<p><strong>In the Claude app,</strong> go to <strong>Customize</strong>, then <strong>Plugins</strong>, and use <strong>Check for updates</strong> on the marketplace.</p>
+<p><strong>In Claude Code,</strong> type <code>/plugin</code>, open <strong>Installed</strong>, pick DevCrew and choose <strong>Update now</strong>.</p>
+<h2 id="turn-it-off-or-remove-it">Turn it off or remove it</h2>
+<p><strong>In the Claude app,</strong> open the plugin under <strong>Customize</strong>, then <strong>Plugins</strong>.</p>
+<p><strong>In Claude Code,</strong> type <code>/plugin</code>, open <strong>Installed</strong> and pick DevCrew. You can disable it or uninstall it there.</p>
+<p>Your project stays as it is either way.</p>
+</div>
+<nav class="turn" aria-label="Previous and next page"><a class="previous" href="./"><span>Previous</span>Overview</a><a class="next" href="first-steps.html"><span>Next</span>Your first steps</a></nav>
+<footer>
+<p>
+Copyright © 2026 Isaiah
+</p>
+<p><a href="privacy.html">Privacy</a><a href="https://github.com/Dev-Isaiah/devcrew-web-app/blob/main/LICENSE">License</a><a href="https://github.com/Dev-Isaiah/devcrew-web-app/security/policy">Report a security problem</a></p>
+</footer>
+</main>
+<nav class="contents" aria-labelledby="contents-title"><h2 id="contents-title">On this page</h2><ul><li><a href="#in-the-claude-app">In the Claude app</a></li><li><a href="#in-claude-code">In Claude Code</a></li><li><a href="#what-you-need">What you need</a></li><li><a href="#check-that-it-works">Check that it works</a></li><li><a href="#update-it">Update it</a></li><li><a href="#turn-it-off-or-remove-it">Turn it off or remove it</a></li></ul></nav>
+</div>
+<dialog class="dc-dialog search" id="search" aria-label="Search the docs">
+  <div class="search__top"><label class="dc-visually-hidden" for="find">Search the docs</label>
+  <input class="dc-input" id="find" type="search" placeholder="Try login, backup or phone" autocomplete="off" spellcheck="false">
+  <button class="dc-button" id="search-close" type="button">Close</button></div>
+  <p class="dc-help" id="found" role="status"></p>
+  <ul id="results"></ul>
+</dialog>
+<script src="search-words.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
