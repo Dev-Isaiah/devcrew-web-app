@@ -781,7 +781,7 @@ window.searchWords = [
   "title": "The plugin",
   "link": "privacy.html#the-plugin",
   "where": "Privacy",
-  "text": "DevCrew is a set of written instructions plus three small scripts that run on your own computer. One adds a short note when a session starts. One checks what Claude is about to read, write or run, and stops a few risky things. One keeps track of how long a request has been running. That last script saves two times per session in your computer's temporary folder. None of the scripts connects to the internet."
+  "text": "DevCrew is a set of written instructions plus three small scripts that run on your own computer. One adds a short note when a session starts. One checks what Claude is about to read, write or run, and stops a few risky things. One keeps track of how long a request has been running. That last script saves two times per session in your computer's temporary folder. None of the scripts connects to the internet. The shorter version for Claude's plugin directory comes without those scripts, so it's only the instructions."
  },
  {
   "title": "Claude",

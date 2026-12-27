@@ -10,6 +10,10 @@
   },
   "homepage": "https://dev-isaiah.github.io/devcrew-web-app/",
   "repository": "https://github.com/Dev-Isaiah/devcrew-web-app",
+  "documentationUrl": "https://dev-isaiah.github.io/devcrew-web-app/",
+  "supportUrl": "https://github.com/Dev-Isaiah/devcrew-web-app/issues/new/choose",
+  "privacyPolicyUrl": "https://dev-isaiah.github.io/devcrew-web-app/privacy.html",
+  "termsOfServiceUrl": "https://github.com/Dev-Isaiah/devcrew-web-app/blob/main/LICENSE",
   "license": "LicenseRef-PolyForm-Shield-1.0.0",
   "keywords": [
     "web-apps",
