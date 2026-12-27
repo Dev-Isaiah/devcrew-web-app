@@ -28,12 +28,12 @@ default-src 'self'; script-src 'nonce-{RANDOM}' 'strict-dynamic'; style-src 'sel
    - Per-request pages: new nonce per response, only on your template's scripts, with `Cache-Control: private` so CDNs can't share it.
    - Static or cached: swap only the nonce for each script's `'sha256-...'`, plus matching `integrity="sha256-..."` on every `<script src>`, rebuilt on change.
    - Neither: `script-src 'self'` plus exact third-party domains (also `frame-src`, `connect-src`), no wildcards.
-   - Never `'unsafe-inline'` or `'unsafe-eval'` for scripts. Unquoted keywords silently fail. No `onclick=` or `javascript:`. Run CSP Evaluator.
+   - No `onclick=` or `javascript:`. Scripts never get `'unsafe-inline'`, nor the matching keyword for eval. Unquoted keywords silently fail. Run CSP Evaluator.
 6. Try every main page and flow with DevTools open; with traffic, collect reports about a week. Allow only what's needed, then drop `-Report-Only`. Update it for new third-party scripts.
 7. Recheck preview, then live, including a 404. Put before and after in the PR. Add the headers to `security-check`'s list.
 
 Also fix the code:
-- User text: `textContent`, not `innerHTML` or `eval`; sanitize HTML and SVG (DOMPurify). Never in scripts, styles or URLs; no user-uploaded CSS (`url(...)` can leak data).
+- User text: `textContent`, not `innerHTML`; sanitize HTML and SVG (DOMPurify). No user-uploaded CSS (`url(...)` can leak data). Never in scripts, styles, URLs or eval.
 - User links: only `https:`, `http:`, `mailto:`.
 - CDN scripts: `integrity` and `crossorigin`. Risky widgets: `<iframe sandbox>`.
 - GET never changes data. Cookie logins: check `Origin` or a CSRF token on every change.

@@ -14,7 +14,7 @@ Copy the steps as a checklist and tick them off.
 1. **Narrow the job.** List its few jobs; politely decline the rest.
 2. **Trust map**, three tables: goes in (from, trusted?, guard); AI can do (scope, human OK?); output goes to (guard). Cover users, tuning data, outside services, web content, the model. Mark each path from outside content to the prompt. Screen files, images, search results and retrieved text like user messages.
 3. **Least power.**
-   - Smallest tool scope: read-only if possible, one customer, no delete. Use the user's permissions, never an admin or service key. Database: read-only role or safe-column views. Never `eval` or run model text as code, shell or SQL.
+   - Smallest tool scope: read-only if possible, one customer, no delete. Use the user's permissions, never an admin or service key. Database: read-only role or safe-column views. Never run model text as code (eval), shell or SQL.
    - Human approval only for costly or permanent actions (approvers tire): sending, paying, deleting, publishing, permissions.
    - Check new features for added permissions, unapproved actions or legal risk.
 4. **Prompt data.**

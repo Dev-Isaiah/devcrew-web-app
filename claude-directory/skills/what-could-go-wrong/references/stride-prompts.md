@@ -11,7 +11,7 @@ Letters that apply: external entity S R; process all six; data store T I D (R fo
 - **Denial of service:** small request, big work; disk, quota or money running out; dependency down. Fix: authenticate before costly work, rate and size limits, timeouts, quotas.
 - **Elevation:** direct calls to admin endpoints, input run as code. Fix: authorize in every server entry point, least privilege, parameterized queries.
 
-**postMessage:** exact target origin, never `*`. Match `event.origin` exactly, no `includes` or `startsWith`. Validate shape; never `innerHTML` or `eval`. Send IDs, not prices or permissions.
+**postMessage:** exact target origin, never `*`. Match `event.origin` exactly, no `includes` or `startsWith`. Validate shape; never `innerHTML` or eval. Send IDs, not prices or permissions.
 
 **Accounts** ("no" or "don't know" needs a fix or accepted reason):
 - Every creation path known, default passwords changed, shared and fake accounts handled? Plan if the SSO provider is compromised or dropped?

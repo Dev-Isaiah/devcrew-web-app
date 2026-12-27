@@ -24,7 +24,7 @@ Touches login, permissions, personal data, money or tenants? Also `what-could-go
 - Admin checked on the server, in its own routes. Checks live in one helper. Keys that bypass rules only where code checks itself.
 - Rate limits on login, reset, invites, anything that sends email or costs money.
 
-**2. Injection:** parameterized queries only. No input in shell, `eval`, `new Function`, templates or dynamic `import`. Sort columns and table names from a fixed list.
+**2. Injection:** parameterized queries only. No input in `new Function`, dynamic `import`, templates, shell or eval. Sort columns and table names from a fixed list.
 
 **3. Output (XSS):** framework escaping, also for data from your own database and echoed errors. `innerHTML`, `document.write`, `dangerouslySetInnerHTML`, `v-html` need a reason and a maintained sanitizer (DOMPurify) applied last. User URLs `https:` only, no `javascript:`. Encode for the context.
 
@@ -44,7 +44,7 @@ Touches login, permissions, personal data, money or tenants? Also `what-could-go
 
 **7. Packages:** lockfile committed, `npm ci` in CI. New package: spelling, maintainer, install scripts, needed? Scanner on every build and weekly. Supported framework versions. CDN scripts pinned with `integrity`. Pipeline settings protected.
 
-**8. `postMessage`:** exact target origin, never `*`. Exact `event.origin` match, no `includes` or `startsWith`. Schema-parse; keep out of `innerHTML` and `eval`; recompute what matters on the server.
+**8. `postMessage`:** exact target origin, never `*`. Exact `event.origin` match, no `includes` or `startsWith`. Schema-parse; keep out of `innerHTML` and eval; recompute what matters on the server.
 
 **9. Security logs:** sign-ins, lockouts, denials, validation failures on sensitive actions, permission, admin and export actions, with who, what, when, where, outcome. No passwords, tokens, keys or personal data. Strip line breaks, cap length. Protected from editing; repeated failures alert.
 
