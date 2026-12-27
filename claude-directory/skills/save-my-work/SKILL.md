@@ -16,7 +16,7 @@ Project rules win (branch style, commit format, merge method). First read `../as
 | Branch for a new task | Going online or changing what users see |
 | | Undoing or discarding saved work, changing history, force push |
 
-If `main` deploys by itself, say in the question that merging goes live. With `Auto-save: off` in `CLAUDE.md`, or "don't save by yourself", ask each time.
+If `main` deploys by itself, say in the question that merging goes live. With `Auto-save: off` in the project notes, or "don't save by yourself", ask each time.
 
 Say: "I saved a checkpoint, and your private copy on GitHub is up to date. To go back to it, say 'undo the last step'." First copy: "Should I keep a private copy in your GitHub account (a website that stores projects)? If this computer breaks, you'd still have it. It's free, and only you can see it."
 
@@ -28,12 +28,12 @@ Copy the steps as a checklist and tick them off.
 
 1. **Look.** `git status`, then `git fetch -p` and `git status` again (ahead or behind is only as fresh as the last fetch). Say branch, unsaved files, ahead or behind.
    - No repo: `git init`, `.gitignore`, first commit, then after their yes `gh repo create <name> --private --source=. --push`. Full setup: `set-up-github`.
-   - New machine: Git 2.23+, `user.name`, `user.email` (offer GitHub's hidden one), `core.editor "code -w"`, `gh auth login` (HTTPS, yes to Git) or a fine-grained token, not a password.
+   - Git not ready: the person installs Git 2.23+ and signs in themselves with `gh auth login` (HTTPS, yes to Git). Set `user.name` and `user.email` (offer GitHub's hidden one) for this project only, never the whole computer.
    - Never commit secrets: first check the committed `.gitignore` covers `.env`, keys and local config. Already tracked: `git rm --cached <file>`, ignore, commit. Leaked: new key at once, kill the old one (`fix-a-leaked-key`); deleting the file or history isn't enough.
    - GitHub refuses 100 MB files (warns at 50): use storage. Committed, not pushed: undo, ignore, recommit.
 2. **One branch per task**, never work on `main`: `git switch main && git pull`, `git switch -c <type>/<short-name>` (`feat/42-add-login`; initials first if two people). Merge within a day if you can, keep about three open at most, hide unfinished work behind a switch. Don't reuse merged branches.
 3. **Commit small.** One working step, one kind of change; tidy-ups separate (`clean-up-code`). `git add <files>` (`-p` for part), not `git add .` unchecked. Read `git diff --staged`; run `git diff --check`. No spaces in file names. Message: `feat: add email check (#42)`, a lowercase command under about 60 characters. Types: `feat`, `fix`, `docs`, `test`, `refactor`, `chore`. Body if needed: why, links, how tested.
-4. **Push.** `git push -u origin <branch>`, then `git push`, at least every session end, even half-done. Rejected: `git fetch`, read `git log HEAD..origin/<branch>`, `git merge origin/<branch>`, test, push.
+4. **Push,** only to the private copy they agreed to: `git push -u origin <branch>`, then `git push`, at least every session end, even half-done. Rejected: `git fetch`, read `git log HEAD..origin/<branch>`, `git merge origin/<branch>`, test, push.
 5. **Pull request.** First `git fetch`, `git merge origin/main`, test, push. Split above about 400 changed lines; `--draft` for early eyes; `Closes #12` for an issue. Text: `wrap-up`. Review, even alone: `review-my-code`. After their yes, only on green: `gh pr checks --watch && gh pr merge --squash --delete-branch`.
 6. **After merge.** `git switch main && git pull`, `git branch -d <branch>`. Refused? Pull again; `-D` only when the work is surely on GitHub. Release: `git tag -a v1.0.0 -m "..."`, `git push origin v1.0.0`.
 

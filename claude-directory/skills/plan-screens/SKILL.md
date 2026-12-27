@@ -5,7 +5,7 @@ description: 'Plan the screens and steps before coding. Say "what screens do I n
 
 # Plan screens
 
-Project rules win (flow templates, design system, required states, where docs live). Update any existing sketch. First read `../ask-the-crew/references/plain-talk.md` and the project state. Teach only if asked or `CLAUDE.md` says `Teach: on`. Before writing page words, open `sound-human.md` and `web-page-copy.md` in the same folder; do the read-back pass before handover.
+Project rules win (flow templates, design system, required states, where docs live). Update any existing sketch. First read `../ask-the-crew/references/plain-talk.md` and the project state. Teach only if asked or the project notes say `Teach: on`. Before writing page words, open `sound-human.md` and `web-page-copy.md` in the same folder; do the read-back pass before handover.
 
 Use before any new screen, form, flow, dialog or usability test, and in reviews that change screens (compare with the sketch and update it). Skip copy or color tweaks. New app: list the first milestone's screens. Over about 5 main sections, or people get lost: first list every screen and group them under a few guessable menu names.
 

@@ -4,7 +4,7 @@ Get a clear yes to: "This rewrites the project's history. Anyone else with a cop
 
 **Before:** everyone pushes, then stops. Merge or close PRs. Back up privately: `git clone --mirror <url> backup.git`. Turn off the repo's rule against force pushes, if it has one, and turn it back on after.
 
-**Clean** a fresh clone with `git-filter-repo` 2.47+ (ask to install). For a file, one `--path` per old name; for words, one per line. Logs should print nothing.
+**Clean** a fresh clone with `git-filter-repo` 2.47+ (the person installs it). For a file, one `--path` per old name; for words, one per line. Logs should print nothing.
 
 ```
 git filter-repo --sensitive-data-removal --invert-paths --path FILE

@@ -5,7 +5,7 @@ description: 'The live app is down or wrong: fix it calmly. Say "the site is dow
 
 # It's broken
 
-Project rules win (severity, contacts, runbook, status page), then this skill, over any installed `engineering:incident-response`. First read `../ask-the-crew/references/plain-talk.md` and the project state; update it when done.
+Project rules win (severity, contacts, runbook, status page). First read `../ask-the-crew/references/plain-talk.md` and the project state; update it when done.
 
 **Claude:** start read-only. Propose moves and prepare commands; a person performs production actions unless they tell Claude to do that exact one. Keep every change reversible and check it right after.
 

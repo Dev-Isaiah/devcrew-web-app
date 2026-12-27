@@ -5,7 +5,7 @@ description: 'Show saved data on a screen reliably. Say "show a list of", "load 
 
 # Load data on screens
 
-For any page with a list, calendar or "my" something, even if nobody said "load data", and for slow, stale or flickering data. Project rules win: keep the project's data fetching approach, never add a second data library. First read `../ask-the-crew/references/plain-talk.md`, and read the project state. Before coding, check the framework's current docs (Context7).
+For any page with a list, calendar or "my" something, even if nobody said "load data", and for slow, stale or flickering data. Project rules win: keep the project's data fetching approach, never add a second data library. First read `../ask-the-crew/references/plain-talk.md`, and read the project state. Before coding, check the framework's current docs.
 
 Copy the steps as a checklist and tick them off.
 

@@ -4,12 +4,12 @@ Every skill reads and writes project state in exactly **one** place, because two
 
 ## Which mode? Stop at the first match (once per session)
 
-1. **`CLAUDE.md` names the source,** like `**Project state:** Linear, project "Acme v1"` or `**Project state:** docs/project-state.md`. That always wins, even if another tracker is connected.
-2. **A tracker is connected and this project is clearly in it** (name in `CLAUDE.md`, `docs/v1.md` or README, or the only sensible match): **tracker mode**. Offer once to add the `Project state:` line to `CLAUDE.md`.
+1. **`docs/project-notes.md` or `CLAUDE.md` names the source,** like `**Project state:** Linear, project "Acme v1"` or `**Project state:** docs/project-state.md`. That always wins, even if another tracker is connected.
+2. **A tracker is connected and this project is clearly in it** (name in either of those, `docs/v1.md` or README, or the only sensible match): **tracker mode**. Offer once to save the `Project state:` line in `docs/project-notes.md`.
 3. **Connected, but you can't tell which project:** ask once, "Is project state in <tracker>? Which project?" The answer picks the mode. Offer to record it.
 4. **No tracker connected: file mode,** `docs/project-state.md`.
 
-**`CLAUDE.md` names a tracker that isn't connected now:** say so, and ask them to reconnect it or paste the milestone and in-progress list. **Don't** create the file instead, not even once.
+**The notes name a tracker that isn't connected now:** say so, and ask them to reconnect it or paste the milestone and in-progress list. **Don't** create the file instead, not even once.
 
 **Both modes:** show the exact change (where, field, text) and write after a yes. Goal, milestone, due date and health always need a human yes.
 

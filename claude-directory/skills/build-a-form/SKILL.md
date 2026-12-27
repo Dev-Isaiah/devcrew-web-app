@@ -5,7 +5,7 @@ description: 'Build a form people can finish. Say "build a form", "a page where 
 
 # Build a form
 
-Project rules win (form library, schema tool, components). First read `../ask-the-crew/references/plain-talk.md` and the project state. Check current library docs (Context7). From a ticket: list all its limits with the fields and name any left for later.
+Project rules win (form library, schema tool, components). First read `../ask-the-crew/references/plain-talk.md` and the project state. Check current library docs. From a ticket: list all its limits with the fields and name any left for later.
 
 Copy the steps as a checklist and tick them off.
 

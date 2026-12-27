@@ -45,7 +45,7 @@ const PLAN = {
   ],
   later: ["Paying online", "Reminder emails"]
 };
-</script><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet"><style>:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1d26);--ink:light-dark(#11284a,#eaf4f5);--soft:light-dark(#4a5d78,#a9c0c8);--teal:light-dark(#0d7a84,#0b5f68);--link:light-dark(#0b6b74,#7fd6dc);--line:light-dark(#cfdde2,#2b4753);--now:light-dark(#fff3cf,#3a3313);--yel:#f7cf6a}
+</script><style>:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1d26);--ink:light-dark(#11284a,#eaf4f5);--soft:light-dark(#4a5d78,#a9c0c8);--teal:light-dark(#0d7a84,#0b5f68);--link:light-dark(#0b6b74,#7fd6dc);--line:light-dark(#cfdde2,#2b4753);--now:light-dark(#fff3cf,#3a3313);--yel:#f7cf6a}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *,::before,::after{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip}

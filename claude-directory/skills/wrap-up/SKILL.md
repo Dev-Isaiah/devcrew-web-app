@@ -5,7 +5,7 @@ description: 'Write the commit, PR and closing note. Say "wrap up", "write the P
 
 # Wrap up
 
-Turn a finished change into an honest PR title, PR description and ticket closing comment, or answer "what did we change?" after a session. Project rules win (PR template, commits, changelog, tracker). First read `../ask-the-crew/references/plain-talk.md` and the project state. Teach only when asked or if `CLAUDE.md` says `Teach: on`. Before writing, read `../ask-the-crew/references/sound-human.md`; do its read-back pass on the drafts.
+Turn a finished change into an honest PR title, PR description and ticket closing comment, or answer "what did we change?" after a session. Project rules win (PR template, commits, changelog, tracker). First read `../ask-the-crew/references/plain-talk.md` and the project state. Teach only when asked or if the project notes say `Teach: on`. Before writing, read `../ask-the-crew/references/sound-human.md`; do its read-back pass on the drafts.
 
 Skip throwaway spikes. Judging whether work is finished belongs to `is-it-done`.
 

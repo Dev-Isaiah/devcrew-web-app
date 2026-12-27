@@ -20,7 +20,7 @@ Copy the steps as a checklist and tick them off. List every setting you'd change
 3. Before the first push (once pushed, treat it as seen):
    - `.gitignore` before the first commit, from GitHub's template: `.env*`, keys, packages, build output, logs. Check for huge files: over 50 MB warns, over 100 MB is refused; use storage or a release.
    - Search for keys (`hide-my-keys`). If found, move it out and make a new one.
-   - Optional: in Settings > Emails, keep your email private and block pushes that expose it. Set the address shown with `git config --global user.email`.
+   - Optional: in Settings > Emails, keep your email private and block pushes that expose it. Set the address shown for this project only, with `git config user.email`.
 4. Make and push: `gh repo create <name> --private --source=. --remote=origin --push`. From nothing: `--private --add-readme --gitignore <template> --clone`. Needs a README (`write-the-readme`); private needs no licence.
 5. Merge settings: `gh repo edit --enable-squash-merge --enable-merge-commit=false --enable-rebase-merge=false --squash-merge-commit-message pr-title-description --delete-branch-on-merge --allow-update-branch`. Turn off unused wiki and projects. Settings > Actions > General: keep "Read repository contents". Offer to delete old branches, by name, only if the PR merged and the newest commit is the merged one.
 6. Protect main: follow `references/protect-main.md`. GitHub enforces no rules on free private, CODEOWNERS included: say it's a reminder, not a lock.

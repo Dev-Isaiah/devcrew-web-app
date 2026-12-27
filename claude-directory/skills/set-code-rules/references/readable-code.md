@@ -1,6 +1,6 @@
 # Readable code
 
-After a yes, copy into `CLAUDE.md` once:
+After a yes, copy into the same rules file once:
 
 ```
 Readable code:

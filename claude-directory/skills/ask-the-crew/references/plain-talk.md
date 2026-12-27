@@ -56,7 +56,7 @@ Example: "Your project is only on this computer. If it breaks, you lose it. Shou
 ## Teaching: only when asked
 
 - "Teach me", "why?", "explain", "I don't get it": that one answer gets the plain meaning, a real-life comparison, the real term and where to learn more. Then back to short.
-- `Teach: on` in the project's `CLAUDE.md`: add a 2 to 3 line "Why this matters" to each result.
+- `Teach: on` in `docs/project-notes.md` or `CLAUDE.md`: add a 2 to 3 line "Why this matters" to each result.
 - `Teach: off` or no line: at most one optional closing line, "Want to know why? Ask."
 
 **Safety rules always keep their why,** in one line: "Don't put the API key in the code. Anyone who sees the code could use your account."
