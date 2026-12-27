@@ -18,7 +18,7 @@ Project rules win over this minimum. Ask before adding any package, service or t
    - Name by job (`PAYMENTS_SECRET_KEY`) and make test and live look different at a glance (such as values starting `test_` or `live_`). Code reads `process.env.X`, never a literal.
    - Practise rotating at least twice a year.
 
-   The guard blocks you from env files, so the person types all real values, there and in host settings. Name the file, site, project, key, and test or live. Give the empty line (`KEY_NAME=`) to fill and save. Explain any command in one line first. Check without showing the value: the error goes after a restart, or code reports only "set" or "missing".
+   Never open env files yourself. The person types all real values, there and in host settings. Name the file, site, project, key, and test or live. Give the empty line (`KEY_NAME=`) to fill and save. Explain any command in one line first. Check without showing the value: the error goes after a restart, or code reports only "set" or "missing".
 4. **Blind git.** `.gitignore`: `.env`, `.env.*`, `!.env.example`. `.env.example`: every name, empty or fake value, source in a comment; copy to `.env.local`. `.claude/settings.json`: `"permissions": { "deny": ["Read(./.env)", "Read(./.env.*)"] }`, keeping `.env.example` readable.
 5. **Search files and all history** with `gitleaks dir -v` and `gitleaks git -v`, or for `sk_live_`, `sk-`, `AKIA`, `ghp_`, `github_pat_`, `xox`, `-----BEGIN`, `service_role`, `eyJ`, `postgres://` with a password. A real key found is leaked, even if deleted, since old commits keep it: run `fix-a-leaked-key` now.
 6. **Fill the key map** from `references/key-map-template.md`.

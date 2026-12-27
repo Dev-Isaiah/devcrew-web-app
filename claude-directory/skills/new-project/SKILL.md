@@ -36,8 +36,8 @@ Copy the steps as a checklist and tick them off.
 7. Project state, per question 7.
    - Tracker: no `docs/project-state.md`. Put `Phase: Plan` in the project description, the finish line as a milestone checklist, the tools decision, and parked ideas as "Later" tickets.
    - File: `docs/project-state.md` from `../ask-the-crew/references/project-state-template.md`, with phase Plan, the tools decision and parked ideas.
-8. Follow `references/claude-md-block.md`.
-9. Repo basics: README with run steps; `.env` in `.gitignore`, `.env.example` with names only; pull requests into main; one check command (tests and linter) and Definition of Done (default in `is-it-done`) in `CLAUDE.md`. GitHub: `set-up-github`. First tickets once tools are picked: `.gitignore` before the first save, run and test commands, one real test, automatic deploy, separate practice and live copies, database changes as files, backup, logs, downtime alert.
+8. Offer the project notes in `references/claude-md-block.md`; add them after a yes.
+9. Repo basics: README with run steps; `.env` in `.gitignore`, `.env.example` with names only; pull requests into main; one check command (tests and linter) and Definition of Done (default in `is-it-done`) in `CLAUDE.md`, after a yes. GitHub: `set-up-github`. First tickets once tools are picked: `.gitignore` before the first save, run and test commands, one real test, automatic deploy, separate practice and live copies, database changes as files, backup, logs, downtime alert.
 10. Copy `../plan-the-build/references/plan-page-template.md` to `docs/plan.html`. Fill `PLAN` (rules: `plan-page.md` there): name, one line, 3 to 6 screens (`plan-screens` settles them), milestones, no tickets.
 11. Re-check and fix: limits above hold; nothing is both finish line and not-doing; every area and open decision has one owner, decisions a decide-by date; files and tracker agree on milestones and dates; `docs/plan.html` opens.
 

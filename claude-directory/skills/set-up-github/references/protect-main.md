@@ -34,7 +34,7 @@ fi
 On each computer (add to README setup): `chmod +x .githooks/pre-push` and `git config core.hooksPath .githooks`. Husky or similar: use its `pre-push` file. The `lock-it-down` secret check goes in `.githooks/pre-commit`. `--no-verify` only in an emergency, when the person says so.
 
 2. Merge only with `gh pr checks --watch --fail-fast && gh pr merge --squash --delete-branch`. It fails with no checks: set them up, or say so and merge by hand.
-3. Add to `CLAUDE.md`: "Never push to `main`. Merge only with green checks and a yes from the owner." Optional: run checks on pushes to `main` too, so a slip emails you.
+3. After a yes, add to `CLAUDE.md`: "Never push to `main`. Merge only with green checks and a yes from the owner." Optional: run checks on pushes to `main` too, so a slip emails you.
 
 ## Test
 

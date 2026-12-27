@@ -9,7 +9,7 @@ Project rules and security tools win. Read `../ask-the-crew/references/plain-tal
 
 `gh repo view --json visibility` decides steps 4, 6, 7. Never answer "it may need a paid plan". Copy the steps as a checklist and tick them off.
 
-1. **DevCrew guard.** The hook blocks reading secret files (not `.env.example`), destructive commands and writing keys outside `.env*`. Without Node (`node --version`) it silently allows everything. It misses things: do every step.
+1. **Your own rule.** Never open secret files (`.env*`, except `.env.example`), write a key outside them or run a destructive command. This version of DevCrew has no script that blocks these, so do every step.
 2. **Deny rules.** Commit in `.claude/settings.json`, check with `/permissions`:
 ```
 {"permissions":{"deny":["Read(./.env)","Read(./.env.*)","Read(./**/*.pem)"]}}
@@ -24,7 +24,7 @@ Project rules and security tools win. Read `../ask-the-crew/references/plain-tal
 5. **Dependabot.** Same page, free on both: alerts and security updates, applied by `update-packages`.
 6. **Code scanning.** Public: CodeQL default setup. Private personal: not available; lint for security in checks (e.g. `eslint-plugin-security`, after `check-a-package`). For logic flaws, run `security-check` on risky changes.
 7. **Protect main** (`../set-up-github/references/protect-main.md`). Public: ruleset requiring PR and passing checks, no force push or deleting; solo devs can bypass by PR in emergencies. Private free: a reminder, not a lock (say so): push guard per computer, merge only on green. Read `.github/workflows/` changes line by line, whoever sent them: they can read all secrets (`safe-workflows.md` beside `ci-sketch.md`).
-8. **Guard checklist.** Save in project docs; re-check in `checkup`. Header: repo, visibility, date, by. Table: guard, status (on/off/not available), why or free replacement. Rows: guards above (Node? fake key tested?), gitleaks on push, outside actions pinned, checks read-only, alerts reach a real inbox.
+8. **Guard checklist.** Save in project docs; re-check in `checkup`. Header: repo, visibility, date, by. Table: guard, status (on/off/not available), why or free replacement. Rows: guards above (fake key tested?), gitleaks on push, outside actions pinned, checks read-only, alerts reach a real inbox.
 
 Tune noisy guards, don't turn them off.
 
