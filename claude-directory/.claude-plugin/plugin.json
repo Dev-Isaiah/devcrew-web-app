@@ -1,0 +1,37 @@
+{
+  "name": "devcrew-web-app",
+  "displayName": "DevCrew: Web App",
+  "version": "0.22.0",
+  "icon": "./.claude-plugin/icon.png",
+  "description": "Helps you plan, build and launch a web app, then keep it running. It explains things in plain words and follows the rules your project already has. If you don't know where to begin, ask \"where do I start?\"",
+  "author": {
+    "name": "Isaiah",
+    "url": "https://github.com/Dev-Isaiah"
+  },
+  "homepage": "https://dev-isaiah.github.io/devcrew-web-app/",
+  "repository": "https://github.com/Dev-Isaiah/devcrew-web-app",
+  "license": "LicenseRef-PolyForm-Shield-1.0.0",
+  "keywords": [
+    "web-apps",
+    "product",
+    "planning",
+    "ux",
+    "design",
+    "accessibility",
+    "architecture",
+    "api",
+    "engineering",
+    "git",
+    "code-review",
+    "debugging",
+    "testing",
+    "security",
+    "privacy",
+    "performance",
+    "devops",
+    "incident-response",
+    "maintenance",
+    "documentation",
+    "beginners"
+  ]
+}
