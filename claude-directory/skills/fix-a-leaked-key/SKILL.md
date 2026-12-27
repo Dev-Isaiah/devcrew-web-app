@@ -12,7 +12,7 @@ description: 'A key or password got out: do this first. Say "I pushed my API key
 3. **Kill the old key** at the provider ("Roll" usually does 2 and 3). Confirm it fails. Restrict the new one. GitHub auto-kills only its own tokens in public repos; otherwise delete in Settings > Developer settings. Unsure which? GitHub's settings can cancel all the account's tokens and keys at once, but everything using them must sign in again.
 4. **Check misuse** from leak to kill: usage and AI spikes, logs, bill, unknown IPs, exports, new servers, users or admins. Set a spending cap or alert. Customer data touched: `respond-to-a-hack`. Surprise bill: ask support soon to waive it.
 5. **Clean the code.** Use `hide-my-keys`. Git-ignore `.env*`. Deleting the file or commit is not a fix.
-6. **Look for more.** Run `gitleaks git -v` on all history (ask to install) or search key shapes. Rotate every live key. If a check printed one, delete that run's Actions log.
+6. **Look for more.** Run `gitleaks git -v` on all history (the person installs it) or search key shapes. Rotate every live key. If a check printed one, delete that run's Actions log.
 7. **Git history.** Once rotated, cleaning is optional; for private repos just note it. For private details, client files or irreplaceable keys, use `references/clean-the-history.md`. Ask before every rewrite or force push. Never rewrite others' branches.
 8. **Write the note**, then add guards with `lock-it-down`.
 

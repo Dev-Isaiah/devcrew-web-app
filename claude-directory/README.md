@@ -14,9 +14,9 @@ Open your project and say "where do I start?" It looks at what you have so far a
 
 There are four reviewers too: `screen-reviewer`, `security-guard`, `ship-checker` and `test-writer`. They check work they didn't build themselves.
 
-## This version and the one on GitHub
+## What's inside
 
-Both have the same 82 skills. The ones here are written shorter, and this version comes with no scripts, only written instructions. The [GitHub version](https://github.com/Dev-Isaiah/devcrew-web-app) also has a safety guard, which stops Claude from opening files that hold your real keys and from running a few dangerous commands. Install one or the other, not both.
+Everything here is written instructions. There are no scripts, so nothing runs by itself when you install it. The skills are written to leave your computer's settings and Claude's settings alone, and any notes they keep are ordinary files in your project.
 
 ## What it reads and sends
 

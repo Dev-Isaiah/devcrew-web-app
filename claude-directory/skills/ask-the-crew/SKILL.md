@@ -56,7 +56,7 @@ Special cases:
 
 Give the full briefing. Copy the steps as a checklist and tick them off.
 
-1. **Read what exists:** `CLAUDE.md`, `docs/v1.md` (the one-pager), decision records (`docs/decisions/`, `docs/adr/` or tracker documents), README. Find the project state using `references/project-state-source.md`. A state file older than two weeks is a guess.
+1. **Read what exists:** `CLAUDE.md`, `docs/project-notes.md`, `docs/v1.md` (the one-pager), decision records (`docs/decisions/`, `docs/adr/` or tracker documents), README. Find the project state using `references/project-state-source.md`. A state file older than two weeks is a guess.
 2. **Glance at the repo and tracker.** Not an audit.
    - Repo: code, `git log --oneline -15`, open branches, a README that says how to run it.
    - Tracker: active milestone and date, in progress, blocked. In tracker mode also the latest health update and open decisions. "Done" isn't proof; if it matters, say "unverified".
@@ -83,7 +83,7 @@ Give the full briefing. Copy the steps as a checklist and tick them off.
    - Missing, existing project, tracker mode: don't create a file. Propose the missing pieces (phase line, milestone, health update) in the tracker.
    - Missing, existing project, file mode: offer `docs/project-state.md` from `references/project-state-template.md`, filled from the evidence. Mark anything inferred "(guess, please confirm)". Show it before saving.
    - Out of date: list the exact changes and why.
-   - `CLAUDE.md` has no `Project state:` line: offer the project notes in `../new-project/references/claude-md-block.md`, so the state is easy to find.
+   - No `Project state:` line in `docs/project-notes.md` or `CLAUDE.md`: offer the project notes in `../new-project/references/project-notes.md`, so the state is easy to find.
 
 **Output, kept short:**
 
@@ -113,7 +113,7 @@ Use whenever you suggest checks. Each line adds to those above. Running everythi
 
 Reviewer agents (Claude Code only): `security-guard`, `test-writer`, `screen-reviewer`, `ship-checker`.
 
-**Theirs to decide:** the official phase, whether to take the suggested skill, which source is right, any change to goal, milestone, due date or health, where project state lives if `CLAUDE.md` doesn't say, and adding the project notes.
+**Theirs to decide:** the official phase, whether to take the suggested skill, which source is right, any change to goal, milestone, due date or health, where project state lives if the notes don't say, and adding the project notes.
 
 **Next:** run the skill named. Come back after finishing something, or at the start of the next session.
 

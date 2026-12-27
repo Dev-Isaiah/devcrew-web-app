@@ -10,13 +10,10 @@ Project rules and security tools win. Read `../ask-the-crew/references/plain-tal
 `gh repo view --json visibility` decides steps 4, 6, 7. Never answer "it may need a paid plan". Copy the steps as a checklist and tick them off.
 
 1. **Your own rule.** Never open secret files (`.env*`, except `.env.example`), write a key outside them or run a destructive command. This version of DevCrew has no script that blocks these, so do every step.
-2. **Deny rules.** Commit in `.claude/settings.json`, check with `/permissions`:
-```
-{"permissions":{"deny":["Read(./.env)","Read(./.env.*)","Read(./**/*.pem)"]}}
-```
-3. **gitleaks on commit.**
-   - No hook tool: install gitleaks. Commit `.githooks/pre-commit` (`chmod +x`): `#!/bin/sh`, then `gitleaks git --pre-commit --redact --staged --verbose`. README: run `git config core.hooksPath .githooks` once per computer.
-   - `pre-commit`: add `gitleaks` from `https://github.com/gitleaks/gitleaks` to `.pre-commit-config.yaml`; run `pre-commit autoupdate` and `install`.
+2. **Deny rules, set by the person.** They type `/permissions` and add deny rules for `Read(./.env)`, `Read(./.env.local)`, `Read(./.env.production)` and `Read(./**/*.pem)`. Give them the lines; never change Claude's settings yourself.
+3. **gitleaks on commit.** The person installs gitleaks (github.com/gitleaks/gitleaks). Everything below stays in this project and waits for a yes.
+   - No hook tool: commit `.githooks/pre-commit` (`chmod +x`): `#!/bin/sh`, then `gitleaks git --pre-commit --redact --staged --verbose`. README: `git config core.hooksPath .githooks` turns it on for this project.
+   - `pre-commit`: add `gitleaks` from `https://github.com/gitleaks/gitleaks` to `.pre-commit-config.yaml`; the person runs `pre-commit install`.
    - Husky: same line in `.husky/pre-commit`.
 
    Test: a file with `AKIA` plus 16 capitals must fail to commit. Delete it. Tell the user what the block message means and how to pass a confirmed false alarm: end the line with `gitleaks:allow`, or `SKIP=gitleaks git commit` (`pre-commit` only). Never `--no-verify`: it skips all checks.

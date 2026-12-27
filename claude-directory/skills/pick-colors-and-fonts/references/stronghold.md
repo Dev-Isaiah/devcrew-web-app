@@ -4,7 +4,7 @@
 1. Copy the `css` block of `stronghold-css.md` into `stronghold.css` in the project's styles folder, and load it once for the whole app. Copy it exactly with a small script; don't retype it. Take the `js` block (`stronghold.js`) only for Tabs or Menu.
 2. Put the font files for Archivo and Archivo Condensed (weights under Rules) in a `fonts/` folder next to `stronghold.css`, with `OFL.txt`; only if you can't, use the framework's font loader or Google Fonts. Both are free to use in products you sell (SIL Open Font License). Loader makes its own family names? Set `--font-sans` and `--font-heading` to them.
 3. On `<html>`: `data-theme="light"` (yellow, the default), `dark`, `blue` or `blue-dark`. If the app offers light and dark, save the choice and set it before the page draws, so it doesn't flash. One color per app.
-4. Save the rules and parts below as `docs/design/stronghold.md`, and after a yes add to `CLAUDE.md`: "Look: Stronghold (yellow). Rules and parts in `docs/design/stronghold.md`."
+4. Save the rules and parts below as `docs/design/stronghold.md`, starting with: "Look: Stronghold (yellow). Rules and parts in `docs/design/stronghold.md`."
 5. Build the first real screen with the parts; look at it at phone and computer size.
 
 **Tailwind 4:** import `stronghold.css` with `layer(components)` after Tailwind, and add `@theme inline` names pointing at the tokens (`--color-page: var(--page)`, the same for surface, line, text, muted (`--text-muted`), action, on-action, danger). `inline` keeps themes working.

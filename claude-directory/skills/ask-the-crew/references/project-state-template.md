@@ -5,7 +5,7 @@ For `docs/project-state.md`, file mode only (see `project-state-source.md`). Cop
 ```markdown
 # Project state
 
-<!-- Read at the start of every session. Updated by DevCrew skills and by hand.
+<!-- Updated by DevCrew skills and by hand.
      Changes to goal, milestone, due date or health need a human yes.
      Tasks live in the tracker. -->
 

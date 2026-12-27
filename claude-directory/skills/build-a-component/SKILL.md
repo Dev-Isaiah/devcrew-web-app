@@ -5,7 +5,7 @@ description: 'Build one reusable screen piece (button, card, modal). Say "make a
 
 # Build a component
 
-Project rules win: use its UI kit, design tokens and folders (`pick-colors-and-fonts`, `organize-the-code`). First follow `../ask-the-crew/references/plain-talk.md` and read the project state. Check framework docs (Context7) before coding.
+Project rules win: use its UI kit, design tokens and folders (`pick-colors-and-fonts`, `organize-the-code`). First follow `../ask-the-crew/references/plain-talk.md` and read the project state. Check framework docs before coding.
 
 Copy the steps as a checklist and tick them off.
 

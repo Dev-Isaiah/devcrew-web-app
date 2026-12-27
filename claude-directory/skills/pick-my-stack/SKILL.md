@@ -9,7 +9,7 @@ Boring, well-supported tools beat trending ones. Project rules win: keep a stack
 
 Read `../ask-the-crew/references/plain-talk.md`, the project state and the `what-matters-most` card. No card: run that skill or ask for the top 3 in one question.
 
-Check current docs and prices (Context7 or official site) before recommending a tool or version. Say what you checked.
+Check current docs and prices (official site) before recommending a tool or version. Say what you checked.
 
 Copy the steps as a checklist and tick them off.
 

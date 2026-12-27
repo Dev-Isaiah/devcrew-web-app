@@ -82,6 +82,12 @@ There are three small scripts in the `hooks/` folder. None of them sends anythin
 
 Turning the plugin off turns off all three.
 
+## Where your things go
+
+Nothing comes to me, and there's no account to make. Claude does send things to services you use when the job needs it, like your code to GitHub or your app to your hosting company. The [privacy page](https://dev-isaiah.github.io/devcrew-web-app/privacy.html) lists what goes where.
+
+You'll also see a `claude-directory/` folder in this repo. It has the same 82 skills written shorter, without the scripts, for Claude's plugin directory. The install steps above give you the full version, so you can ignore that folder.
+
 ## If something goes wrong
 
 [Tell me what happened](https://github.com/Dev-Isaiah/devcrew-web-app/issues/new/choose), and what you typed right before it. Ideas and questions can go there too. If you've found a security problem, please [send it to me privately](SECURITY.md).

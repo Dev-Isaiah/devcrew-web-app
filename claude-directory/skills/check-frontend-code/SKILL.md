@@ -7,7 +7,7 @@ description: 'Check screen code for mistakes that do real damage. Say "review my
 
 Find screen code that leaks data, trusts wrong numbers, locks people out or is slow. Project rules win (`CLAUDE.md`, docs, project skills). First read `../ask-the-crew/references/plain-talk.md` and the project state.
 
-Use before and after changing a screen, component, form, server action, route handler, iframe, popup or cross-window message. Skip changes with no screen and no server entry point. Next.js and React names are examples; check official docs (Context7 or MDN MCP) before suggesting a framework fix.
+Use before and after changing a screen, component, form, server action, route handler, iframe, popup or cross-window message. Skip changes with no screen and no server entry point. Next.js and React names are examples; check official docs before suggesting a framework fix.
 
 Copy the steps as a checklist and tick them off. Mark each item Pass, Fail or N/A from the code, not assumption. Every Fail is a finding.
 

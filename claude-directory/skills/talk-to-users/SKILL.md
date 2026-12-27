@@ -5,7 +5,7 @@ description: 'Plan talks with real users that get honest answers. Say "talk to u
 
 # Talk to users
 
-Learn why people do things. To see if they can use a design, use `watch-users-try`. Project rules win (consent script, note storage, banned data, who may contact users). First read `../ask-the-crew/references/plain-talk.md` and the project state. Copy the steps as a checklist and tick them off. If installed, `design:user-research` or `design:research-synthesis` can help; these question rules still apply.
+Learn why people do things. To see if they can use a design, use `watch-users-try`. Project rules win (consent script, note storage, banned data, who may contact users). First read `../ask-the-crew/references/plain-talk.md` and the project state. Copy the steps as a checklist and tick them off.
 
 1. **Research question.** One sentence: what to learn and which decision it changes. Add 3 big questions, the problem you think they have, and what you expect to hear.
    - Cover: are they who we think, do they have the problem, how do they solve it today, what would make them switch?

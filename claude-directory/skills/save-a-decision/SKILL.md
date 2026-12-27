@@ -5,7 +5,7 @@ description: 'Write down a big choice and why. Say "write this decision down", "
 
 # Save a decision
 
-Record one decision and its reasons (an ADR) so nobody re-argues or undoes it by accident. Project rules win, including ADR folder, template and numbering. Read `../ask-the-crew/references/plain-talk.md` and, beside it, `sound-human.md` (do its read-back pass on the draft) and `project-state-source.md` (project state). Teach only if asked or `CLAUDE.md` says `Teach: on`. Draft in the same session as the decision. `engineering:architecture`, if installed, helps weigh options.
+Record one decision and its reasons (an ADR) so nobody re-argues or undoes it by accident. Project rules win, including ADR folder, template and numbering. Read `../ask-the-crew/references/plain-talk.md` and, beside it, `sound-human.md` (do its read-back pass on the draft) and `project-state-source.md` (project state). Teach only if asked or the project notes say `Teach: on`. Draft in the same session as the decision.
 
 Copy the steps as a checklist and tick them off.
 
@@ -33,7 +33,7 @@ Copy the steps as a checklist and tick them off.
 7. **Hand back.** Ask the user to accept, change or reject. Say what feedback helps most and which parts need an expert.
 8. **Once accepted:**
    - Update the index. Link it from related ADRs and the code or README that needs it.
-   - Daily rule: suggest one `CLAUDE.md` line ending "See <ADR path>". Suggest a ticket for any check.
+   - Daily rule: suggest one line in `CONTRIBUTING.md` ending "See <ADR path>". Suggest a ticket for any check.
    - Show the project state change, then make it. Tracker: close any ticket with a comment linking the ADR; otherwise the log row is enough. File: move it from "Open decisions" to the top of "Decided" (date, decision, ADR path); update "Last updated". Rejected: same, starting with "Rejected:".
 
 Disagreement after acceptance: record the dissent, then commit. Reopen only on new facts, by superseding.

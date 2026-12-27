@@ -5,7 +5,7 @@ description: 'Build one safe server route or action. Say "add an API", "make an 
 
 # Build an endpoint
 
-Project rules win (style, errors, folders: `plan-the-api`, `organize-the-code`). Read `../ask-the-crew/references/plain-talk.md` and the project state. Check current framework docs (Context7).
+Project rules win (style, errors, folders: `plan-the-api`, `organize-the-code`). Read `../ask-the-crew/references/plain-talk.md` and the project state. Check current framework docs.
 
 Copy the steps as a checklist and tick them off. Do 2 to 4 in order; stop at first failure.
 

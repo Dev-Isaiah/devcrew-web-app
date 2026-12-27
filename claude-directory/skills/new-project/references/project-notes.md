@@ -1,9 +1,9 @@
 # Project notes
 
-Show the person this block, and add it near the top of `CLAUDE.md` only after a yes (create the file if missing; its own rules win). It holds facts about their project and their own choices, nothing about which skills to use. Fill `Project state:` with one form. Tell them once Auto-save is on and can be `off`. Ask once about Teach. A no is fine: carry on without it.
+Show the person this block and save it as `docs/project-notes.md` after a yes. It holds facts about their project and their own choices. DevCrew skills read it when they start; don't add it to `CLAUDE.md`. Fill `Project state:` with one form. Tell them once Auto-save is on and can be `off`. Ask once about Teach. A no is fine: carry on without it.
 
 ```markdown
-## About this project
+# Project notes
 
 **Project state:** <Linear, project "Name"> or <docs/project-state.md>
 **Finish line:** `docs/v1.md`
