@@ -1,6 +1,6 @@
 # Readable code
 
-Copy into `CLAUDE.md` once:
+After a yes, copy into `CLAUDE.md` once:
 
 ```
 Readable code:

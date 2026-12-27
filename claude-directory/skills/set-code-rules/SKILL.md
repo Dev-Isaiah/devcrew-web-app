@@ -14,7 +14,7 @@ Copy the steps as a checklist and tick them off.
 3. **Choose each check** (unchecked rules drift): formatter for style; linter for banned patterns, complexity and unused code; type checker for data shapes; boundary check for area limits and import loops; secret scanner for committed keys; tests for behavior; review for the rest. Structure checks fail the build in tests or CI.
 4. **Configure installed tools.** Run once; fix or list failures. Badly broken rule: warn first, error once fixed. Old messy code: strict only on new and changed lines. Keep a check only if its message is clear, gives the fix, and is right at least 9 times in 10.
 5. **Missing tools:** give the name, what it checks, why, and that it adds a dev dependency. Never install without a yes.
-6. **Add to `CLAUDE.md`**, one line per rule, with one real file to copy:
+6. **Add to `CLAUDE.md`** after a yes, one line per rule, with one real file to copy:
 
 ```
 ## Code rules
