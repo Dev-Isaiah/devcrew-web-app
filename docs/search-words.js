@@ -784,6 +784,12 @@ window.searchWords = [
   "text": "DevCrew is a set of written instructions plus three small scripts that run on your own computer. One adds a short note when a session starts. One checks what Claude is about to read, write or run, and stops a few risky things. One keeps track of how long a request has been running. That last script saves two times per session in your computer's temporary folder. None of the scripts connects to the internet. The shorter version for Claude's plugin directory comes without those scripts, so it's only the instructions."
  },
  {
+  "title": "Your project and the services you use",
+  "link": "privacy.html#your-project-and-the-services-you-use",
+  "where": "Privacy",
+  "text": "Some jobs involve personal details. If a customer asks for a copy of their data, for example, Claude looks them up in your app and keeps a log of the request. Those records stay in your own project and accounts, and I never see them. Claude may also send things to services you use, depending on what you ask for. Your code goes to GitHub when you save your work there. Package names and versions go to npm when Claude installs or checks them. Your app goes to your hosting company when you put it online, and your tickets go to your task tracker if you've connected one. A page's address goes to a speed or accessibility checker if you test it there. Each of those companies handles what it gets under its own privacy policy."
+ },
+ {
   "title": "Claude",
   "link": "privacy.html#claude",
   "where": "Privacy",
