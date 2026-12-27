@@ -17,7 +17,7 @@ Copy the steps as a checklist and tick them off. Mark each item Pass, Fail or N/
    - No secret, key or private env variable in browser code or behind a public prefix (`NEXT_PUBLIC_`).
    - Database, pricing, auth and secrets modules are server-only, so a browser import fails the build (`import 'server-only'`).
    - No per-person data in variables outside the request; the next visitor gets it.
-   - Only the small interactive piece runs in the browser. A `'use client'` file ships all its imports; pass Server Components as `children`.
+   - Only the small interactive piece runs in the browser. A `'use client'` file ships all its imports; give it Server Components as `children`.
    - Browser components get plain serializable data, only the fields shown, never whole rows.
 
 2. **Server entry points.** Every action, handler, endpoint and webhook can be called directly, bypassing the page's login check. Inside each, in order:
@@ -39,7 +39,7 @@ Copy the steps as a checklist and tick them off. Mark each item Pass, Fail or N/
    - Typed links: use the browser's URL parser, allow only `https:` and `mailto:`; `javascript:` runs code.
    - Question every `dangerouslySetInnerHTML`, `v-html` and `{@html}`.
    - Sending `postMessage`: exact target origin from config, never `"*"`, or an attacker's page can get the data.
-   - Receiving: `event.origin` strictly equals an allowlist entry (`includes` and `startsWith` let `yoursite.com.evil.example` through) and `event.source` is the expected window. Validate the whole message with a schema, including type and version. Never pass content to `innerHTML`, `eval` or an unvalidated URL. Remove listeners on cleanup; add none if no messages are expected.
+   - Receiving: `event.origin` strictly equals an allowlist entry (`includes` and `startsWith` let `yoursite.com.evil.example` through) and `event.source` is the expected window. Validate the whole message with a schema, including type and version. Never pass content to `innerHTML`, eval or an unvalidated URL. Remove listeners on cleanup; add none if no messages are expected.
    - Messages carry IDs and choices, not computed money or permissions.
    - Framing: to stop clickjacking, send CSP `frame-ancestors` as an HTTP header (ignored in `<meta>`, no fallback to `default-src`). Use `'none'` for pages never framed, else exact origins; no wildcards on shared hosting, where strangers can deploy. Check headers on a deployed preview, not only config.
 
