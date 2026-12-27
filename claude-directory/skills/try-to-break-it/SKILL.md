@@ -34,7 +34,7 @@ Copy the steps as a checklist and tick them off.
 
 - **Count:** 0, 1, many; each limit and just past it; first, middle, last; sort 9 vs 10; deep nesting.
 - **Input:** one value per group treated alike; empty, spaces, 5,000 characters, emoji, right-to-left, O'Malley, 31 February, negative, letters in numbers, every valid format; type, paste, autofill, keyboard only.
-- **Files:** missing, empty, corrupt, locked, huge, `.exe` renamed `.jpg`, same name twice, from a phone; storage full.
+- **Files:** missing, empty, corrupt, locked, huge, a program renamed as a picture, same name twice, from a phone; storage full.
 - **Edges:** sketch the app, users and dependencies; ask "what if?" at each link. Even your own database can hold unchecked data.
 - **Follow the data:** enter `<b>` and `' OR 1=1 --`, then check everywhere it lands: view, search, export, email, logs, admin, payment provider.
 - **Records:** create, read, update, delete by every route, including undo. Fill optional fields, save, clear, save: old value gone? Child with no parent, delete a parent with children, move a child, remove the last link; check search, reports, logs, emails, recent lists.
