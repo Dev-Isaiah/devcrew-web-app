@@ -10,7 +10,7 @@ Scenario, backup timestamp, method, cost:
 Dependencies: who can start, plan, progress, outside needs, runbook:
 Answer key: counts, record, users, version:
 Clock: start ___ command done ___ app usable ___ noticing and deciding ___
-Checks (pass / fail / re-checked): counts, record, uploads, sign-in, access rules (or no tests), version. Partial: newer rows kept. Oldest: migrations ran; if not, how far back works:
+Checks (passed, failed or re-checked): counts, record, uploads, sign-in, access rules (or no tests), version. Partial: newer rows kept. Oldest: migrations ran; if not, how far back works:
 
 | Did not come back | How to restore | Repo or memory only | Time added |
 |---|---|---|---|
