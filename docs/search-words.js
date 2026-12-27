@@ -757,7 +757,7 @@ window.searchWords = [
   "title": "Does it send my code anywhere?",
   "link": "questions.html#does-it-send-my-code-anywhere",
   "where": "Common questions",
-  "text": "DevCrew doesn't. It has three small scripts that run on your computer, and none of them sends anything. Claude itself works the way it always does. The privacy page has the details."
+  "text": "Never to me. Claude does send things to services you use when the job needs it. Your code goes to GitHub when you save your work there, for example, and your app goes to your hosting company when you put it online. The three small scripts that come with DevCrew run on your computer and don't send anything. The privacy page lists what goes where."
  },
  {
   "title": "Will it ignore my project's own rules?",
